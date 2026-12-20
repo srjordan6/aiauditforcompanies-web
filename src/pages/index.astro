@@ -45,6 +45,11 @@ import Analytics from '../components/Analytics.astro';
   .pain li { margin:10px 0 10px 18px; color:#3A3560; }
   .price { font-family:'Lora',serif; font-size:56px; }
   .price small { font-size:18px; color:var(--gray); font-family:'Poppins',sans-serif; }
+  .offer { display:flex; flex-direction:column; }
+  .offer .price { font-size:40px; margin:6px 0 10px; }
+  .offer p { flex:1; }
+  .offer .btn { margin-top:18px; text-align:center; padding:12px 20px; font-size:15px; }
+  .cta-row .note a { color:var(--orange); }
   .faq details { border-bottom:1px solid #E8E6F0; padding:16px 0; max-width:820px; }
   .faq summary { font-weight:600; cursor:pointer; font-size:16.5px; }
   .faq p { margin-top:10px; color:#3A3560; font-size:15px; }
@@ -80,6 +85,7 @@ import Analytics from '../components/Analytics.astro';
   <div class="cta-row">
     <a class="btn" href="/startaiaudit/">Start Your AI Audit Now</a>
     <span class="note">Tier 1 Snapshot &middot; about 45 minutes &middot; report emailed the moment you finish</span>
+    <span class="note">Securing AI for your IT team? <a href="/startsecurityaudit/">Start the AI IT Security Audit&trade;</a> ($399), or <a href="#pricing">compare both audits</a>.</span>
   </div>
 </div></section>
 
@@ -138,18 +144,35 @@ import Analytics from '../components/Analytics.astro';
 </div></section>
 
 <!-- PRICE / OFFER -->
-<section><div class="wrap">
+<section id="pricing"><div class="wrap">
   <span class="kicker">Straightforward pricing</span>
   <h2>Six-figure audit discipline. Small-business price.</h2>
-  <p class="price">$399 <small>one-time &middot; Tier 1 AI Audit Snapshot</small></p>
+  <p class="lead">Two audits, one for the board and one for the CISO. Buy either, or both together.</p>
+  <div class="grid3 offers">
+    <div class="card offer">
+      <h3>AI Audit Snapshot</h3>
+      <p class="price">$399 <small>one-time</small></p>
+      <p>The governance audit for the board: your AI tools, spend, data exposure and oversight, with a formal auditor's opinion. About 45 minutes.</p>
+      <a class="btn" href="/startaiaudit/">Start the Snapshot</a>
+    </div>
+    <div class="card offer">
+      <h3>AI IT Security Audit&trade;</h3>
+      <p class="price">$399 <small>one-time</small></p>
+      <p>The security audit for the CISO: 143 questions across six security domains. A dated Baseline Score, the Visibility Triangle, a remediation roadmap and a framework crosswalk.</p>
+      <a class="btn" href="/startsecurityaudit/">Start the Security Audit</a>
+    </div>
+    <div class="card offer">
+      <h3>Both audits</h3>
+      <p class="price">$699 <small>one-time</small></p>
+      <p>The governance audit and the security audit in one sitting, with one report set. You save $99 against buying them separately.</p>
+      <a class="btn" href="/startbothaudits/">Start Both Audits</a>
+    </div>
+  </div>
   <p class="body">Compare that to one hour of a Big Four consultant &mdash; or to one data
   incident, one lost enterprise customer, one failed vendor questionnaire. Your report is
   yours to hand to your board, your insurer, your bank, or your biggest customer.</p>
   <p class="body">Need deeper assurance? Tier 2 and Tier 3 multi-respondent engagements
-  with documentation evidence are available after your Snapshot.</p>
-  <div class="cta-row">
-    <a class="btn" href="/startaiaudit/">Start Your $399 Audit</a>
-  </div>
+  with documentation evidence are available after your first audit.</p>
 </div></section>
 
 <!-- FAQ -->

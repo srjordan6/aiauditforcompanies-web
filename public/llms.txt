@@ -33,7 +33,9 @@ banks, or enterprise customers.
 
 ## Pages
 - [Home](https://aiauditforcompanies.com/): the offer, deliverables, pricing, FAQ
-- [Start the audit](https://aiauditforcompanies.com/startaiaudit): the questionnaire
+- [Start the AI Audit Snapshot](https://aiauditforcompanies.com/startaiaudit/): the governance audit, $399
+- [Start the AI IT Security Audit](https://aiauditforcompanies.com/startsecurityaudit/): the six-domain security audit, $399
+- [Start both audits](https://aiauditforcompanies.com/startbothaudits/): both together, $699
 - [Terms of Service](https://aiauditforcompanies.com/terms.html)
 - [Privacy Policy](https://aiauditforcompanies.com/privacy.html)
 - [Disclaimer](https://aiauditforcompanies.com/disclaimer.html)
